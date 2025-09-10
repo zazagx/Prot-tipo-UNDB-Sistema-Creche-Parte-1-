@@ -8,9 +8,9 @@ public class Professor extends Funcionario{
     private String turno;
 
 
-    public Professor(String nome, int idade, String cargo, Turma turma, String turno) {
+    public Professor(String nome, int idade, String cargo, String turno) {
         super(nome, idade, cargo);
-        this.turma = turma;
+        //this.turma = turma;
         this.turno = turno;
 
     }

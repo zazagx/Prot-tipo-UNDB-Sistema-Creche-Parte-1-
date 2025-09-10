@@ -17,11 +17,11 @@ public class Aluno extends Pessoa {
         this.qualNecessidade = qualNecessidade;
     }
 
-    public Aluno(String nome, int idade, String aNecessidade, Responsavel responsavel){
+    public Aluno(String nome, int idade, String necessidadeEspecial, Responsavel responsavel){
         setNome(nome);
         setIdade(idade);
         this.responsavel = responsavel;
-        this.necessidadeEspecial = aNecessidade;
+        this.necessidadeEspecial = necessidadeEspecial;
 
 
 
